@@ -1,5 +1,10 @@
 # Rio de Janeiro Filter for After Effects
 
+> [!IMPORTANT]
+> このプラグインは [onmk AE Plugins](https://github.com/onmokoworks/onmk-ae-plugins/tree/main/plugins/rio-de-janeiro-filter) へ移管されました。今後の開発は移管先で行います。
+>
+> This plug-in has moved to [onmk AE Plugins](https://github.com/onmokoworks/onmk-ae-plugins/tree/main/plugins/rio-de-janeiro-filter). Future development will continue there.
+
 Rio de Janeiroフィルター風の色調を再現するAfter Effectsプラグインです。
 
 非公式の独自実装で、InstagramおよびMetaとは関係ありません。
